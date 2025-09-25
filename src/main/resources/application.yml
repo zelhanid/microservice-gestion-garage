@@ -1,0 +1,46 @@
+server:
+  port: 7070
+
+spring:
+  config:
+    activate:
+      on-profile: h2
+  application:
+    name: microservice-gestion-garage
+  datasource:
+    url: jdbc:h2:mem:garage_db
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    defer-datasource-initialization: true
+  sql:
+    init:
+      mode: always
+      data-locations: classpath:script.sql
+
+    properties:
+      hibernate:
+        format_sql: true
+
+  h2:
+    console:
+      enabled: true
+      path: /h2
+
+logging:
+  level:
+    org.hibernate.SQL: debug
+    org.springdoc: DEBUG
+    org.springframework.web: INFO
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
