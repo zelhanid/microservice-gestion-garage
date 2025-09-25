@@ -1,4 +1,4 @@
-package com.sid.microservicegestiongarage.repositoryTest;
+package com.sid.microservicegestiongarage.repositoryIntegrationTest;
 
 import com.sid.microservicegestiongarage.entity.Garage;
 import com.sid.microservicegestiongarage.enums.VehiculeType;

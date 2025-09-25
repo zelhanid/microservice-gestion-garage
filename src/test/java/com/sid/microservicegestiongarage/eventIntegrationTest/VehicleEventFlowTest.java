@@ -1,4 +1,4 @@
-package com.sid.microservicegestiongarage.eventTest;
+package com.sid.microservicegestiongarage.eventIntegrationTest;
 
 import com.sid.microservicegestiongarage.dto.GarageDTO;
 import com.sid.microservicegestiongarage.dto.VehiculeDTO;

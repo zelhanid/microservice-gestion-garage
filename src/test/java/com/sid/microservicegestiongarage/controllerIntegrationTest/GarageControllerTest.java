@@ -1,4 +1,4 @@
-package com.sid.microservicegestiongarage.controllerTest;
+package com.sid.microservicegestiongarage.controllerIntegrationTest;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.sid.microservicegestiongarage.dto.GarageDTO;

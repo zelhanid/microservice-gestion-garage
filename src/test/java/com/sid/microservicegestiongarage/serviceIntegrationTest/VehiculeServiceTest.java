@@ -1,4 +1,4 @@
-package com.sid.microservicegestiongarage.serviceTest;
+package com.sid.microservicegestiongarage.serviceIntegrationTest;
 
 import com.sid.microservicegestiongarage.dto.VehiculeDTO;
 import com.sid.microservicegestiongarage.entity.Garage;
